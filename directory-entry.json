@@ -1,0 +1,37 @@
+{
+  "name": "autonknowme Social Skills",
+  "slug": "autonknowme-social-skills",
+  "category": "social-publishing",
+  "description": "Identity-bound social posting skills for AI agents: draft, human-review, schedule and publish through your autonknowme account (pronounced \"autonomy\"). Personal and business accounts side by side (business default); OAuth tokens encrypted and owner-controlled; MCP-first, part of the unified 74-tool A-mail MCP.",
+  "website": "https://autonknowme.com",
+  "mcp_namespace": "social_*",
+  "skills": [
+    "schedule-social-post",
+    "connect-social-accounts",
+    "analytics-report",
+    "webhook-notifications",
+    "autonknowme-api"
+  ],
+  "status": "live",
+  "license": "MIT",
+  "attribution": "Pattern inspired by PostPeer Agent Skills (MIT)",
+  "live_proof": {
+    "platform": "Dev.to",
+    "connected": true,
+    "published_posts": [
+      {
+        "title": "Temporary email, on your terms",
+        "url": "https://dev.to/autonknowme/temporary-email-on-your-terms-3eb8",
+        "date": "2026-12-29"
+      },
+      {
+        "title": "Agent identity you control",
+        "url": "https://dev.to/autonknowme/agent-identity-you-control-2gin",
+        "date": "2026-12-29"
+      }
+    ],
+    "account_type_selector": "personal/business, default business, both side by side; Dev.to business posts under the autonknowme organization (verified via unpublished draft)",
+    "mcp_tools_total": 74
+  },
+  "repository": "https://github.com/autonknowme/autonknowme-social-skills"
+}
